@@ -37,3 +37,5 @@ keep them in runtime secret configuration and never commit them to source contro
 
 This project does not install, provision, or expose a LibreTranslate service. Apply the network,
 TLS, authentication, and resource controls appropriate to your self-hosted deployment.
+
+Targets `trussium` `v1.30.2`.
