@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -1355,8 +1355,8 @@ wheels = [
 
 [[package]]
 name = "trussium"
-version = "0.60.0"
-source = { git = "https://github.com/trussiumhq/trussium.git?rev=v0.60.0#88977f3c23812dec2a6004e715235e5409487786" }
+version = "1.30.2"
+source = { git = "https://github.com/trussiumhq/trussium.git?rev=v1.30.2#99e7ad319af0c8a44524d24ea03b5316f933b907" }
 dependencies = [
     { name = "fastapi" },
     { name = "httpx" },
@@ -1392,7 +1392,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.28.0" },
-    { name = "trussium", git = "https://github.com/trussiumhq/trussium.git?rev=v0.60.0" },
+    { name = "trussium", git = "https://github.com/trussiumhq/trussium.git?rev=v1.30.2" },
 ]
 
 [package.metadata.requires-dev]
